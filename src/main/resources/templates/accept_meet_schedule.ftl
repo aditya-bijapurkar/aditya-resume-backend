@@ -5,7 +5,7 @@
     <p> Here is the meeting link: <a href = "${meeting_link}"> ${meeting_link} </a></p>
     <p> Here is the password to join: ${password}</p>
     <p> Talk with you soon....</p>
-    <p>In the meantime, you can <a href="https://www.adityabijapurkar.in">Click here</a> to check Aditya's website</p>
+    <p>In the meantime, you can <a href="https://www.adityabijapurkar.com">Click here</a> to check Aditya's website</p>
     <p>Regards,<br/>Aditya Bijapurkar’s System</p>
   </body>
 </html>
